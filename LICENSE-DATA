@@ -1,0 +1,33 @@
+# Derived data licence
+
+The derived tables in `tables/`, the figure files in `figures/` and the
+journal-formatted supplementary tables in `supplementary_tables/` are released
+under the **Creative Commons Attribution 4.0 International (CC BY 4.0)**
+licence.
+
+You are free to share and adapt the material for any purpose, including
+commercially, provided you give appropriate credit, link to the licence, and
+indicate whether changes were made.
+
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Suggested attribution:
+
+> Wang, Y., & Bai, J. (2026). Code and derived tables for "Replication of a
+> colonic ACE regulatory signal and its colocalization with hypertension
+> diagnosis" [Data set]. GitHub.
+> https://github.com/kongtonglangke/ace-colon-hypertension-mgg
+
+## Third-party material in this repository
+
+- `public/BarcUVa_ACE.tsv` is a subset of the BarcUVa-Seq resource and is
+  distributed under its original **CC BY-SA** licence
+  (https://hdl.handle.net/2445/172697). Share-alike applies to adaptations of
+  this file.
+- The region-level extracts in `data/` (GTEx v8 via the eQTL Catalogue,
+  FinnGen R12, Pan-UK Biobank, 1000 Genomes phase 3) remain subject to the
+  terms of the originating resources listed in `README.md` and in
+  Supplementary Table S1. They are redistributed here as archived analysis
+  inputs, exactly as provided in Online Resource 2 of the manuscript.
+- `manuscript/` contains the authors' manuscript text; copyright remains with
+  the authors.

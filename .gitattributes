@@ -1,0 +1,11 @@
+# Keep every archived file byte-identical on all platforms so that
+# SHA256SUMS.txt verifies after clone on Windows, macOS and Linux.
+* -text
+
+# Explicit binary markers
+*.png binary
+*.pdf binary
+*.eps binary
+*.tif binary
+*.bgz binary
+*.zip binary

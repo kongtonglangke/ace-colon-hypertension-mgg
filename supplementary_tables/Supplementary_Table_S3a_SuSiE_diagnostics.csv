@@ -1,0 +1,26 @@
+"trait","n","rss_s","converged","nsets","warnings"
+"Colon_Transverse",228,0.0354909224741983,TRUE,1,""
+"FinnGen",228,0.00876341929007094,TRUE,3,""
+"FinnGen",246,0.0123399060305264,TRUE,3,""
+"Colon_Transverse",226,0.0349513106218107,TRUE,1,""
+"UKB_HTN",226,0.00386832415200492,TRUE,1,""
+"UKB_HTN",240,0.00439255883914142,TRUE,1,""
+"UKB_SBP",226,0.00536151879603836,TRUE,0,"minimum p value is: 1.1441e-06
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette."
+"UKB_SBP",240,0.00530672321956863,TRUE,0,"minimum p value is: 1.1441e-06
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette."
+"UKB_DBP",226,0.00353716415480259,TRUE,1,""
+"UKB_DBP",240,0.00357350213055666,TRUE,1,""
+"BarcUVa",170,0.0105745274039338,TRUE,1,""
+"FinnGen",170,0.00873163178965533,TRUE,3,""
+"UKB_HTN",170,0.00249851960899716,TRUE,1,""
+"UKB_SBP",170,0.00251379802753734,TRUE,1,"minimum p value is: 7.6516e-06
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette."
+"UKB_DBP",170,0.00193347764910032,TRUE,0,"minimum p value is: 2.7019e-05
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette."
+"Colon_Transverse",166,0.0257410339073747,TRUE,1,""
+"BarcUVa",166,0.0111651465842422,TRUE,1,""

@@ -1,0 +1,20 @@
+ACE v27 Supplementary Data 1 - clean-folder rerun check (2026-12-19)
+
+Command: Rscript --vanilla ACE_validation.R data out
+R: F:/R-4.3.3/bin/x64/Rscript.exe (R 4.3.3), coloc 5.2.3, susieR 0.14.2
+Working folder: extracted Supplementary_Data_1 (ACE_validation.R, data/, public/BarcUVa_ACE.tsv).
+Exit status: 0
+
+SHA-256 comparison of freshly written tables against the archived derived tables:
+ACE_ABF.csv                IDENTICAL
+ACE_SuSiE.csv              IDENTICAL
+GWAS_coverage.csv          IDENTICAL
+SuSiE_diagnostics.csv      IDENTICAL
+marker_r2.csv              IDENTICAL
+matched_variants.csv       IDENTICAL
+rs4292.csv                 IDENTICAL
+variant_coverage_audit.csv IDENTICAL
+sessionInfo.txt            locale-only difference (as previously documented)
+
+Figure script: python ACE_v27_figures.py --out out_fig
+Exit status: 0; 16 output files (Figures 1-4 and Supplementary Figures S1-S4, PDF + PNG), read from tables/ and historical_controls/ inside the extracted package.

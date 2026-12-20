@@ -1,0 +1,10 @@
+﻿gene,tissue,label,expression_p,outcome_p,pph3,pp4_display,pp4_numeric,tested_variants,interpretation,source_file,source_section
+ACE,Kidney cortex,ACE | GTEx kidney cortex,4.2e-8,4.7e-14,0.273,0.727,0.727,351,historical positive benchmark,02_原始数据/gaoxueyaqiguanzhou/Paper02_ACE_RAS/投稿_EJCI/08_构建源文件（不投稿）/src/_table1.md,Table 1
+ACE,Adrenal gland,ACE | GTEx adrenal gland,1.1e-7,4.7e-14,0.226,0.772,0.772,278,historical positive benchmark,02_原始数据/gaoxueyaqiguanzhou/Paper02_ACE_RAS/投稿_EJCI/08_构建源文件（不投稿）/src/_table1.md,Table 1
+ACE,Aorta,ACE | GTEx aorta,8.4e-7,4.7e-14,0.066,0.927,0.927,278,historical positive benchmark,02_原始数据/gaoxueyaqiguanzhou/Paper02_ACE_RAS/投稿_EJCI/08_构建源文件（不投稿）/src/_table1.md,Table 1
+AGT,Adrenal gland,AGT | GTEx adrenal gland,4.0e-28,1.3e-22,1.000,<1e-17,0.00000000000000001,2666,strong signals with distinct causal variants,02_原始数据/gaoxueyaqiguanzhou/Paper02_ACE_RAS/投稿_EJCI/08_构建源文件（不投稿）/src/02_body_text.md,Results section AGT
+AGT,Transverse colon,AGT | GTEx transverse colon,3.9e-18,1.3e-22,1.000,0.000,0.00000001,2387,strong signals with distinct causal variants,02_原始数据/gaoxueyaqiguanzhou/Paper02_ACE_RAS/投稿_EJCI/08_构建源文件（不投稿）/src/03_tables_figures.md,Supplementary intestinal comparison
+AGT,Sigmoid colon,AGT | GTEx sigmoid colon,2.9e-32,1.3e-22,1.000,0.000,0.00000001,2387,strong signals with distinct causal variants,02_原始数据/gaoxueyaqiguanzhou/Paper02_ACE_RAS/投稿_EJCI/08_构建源文件（不投稿）/src/03_tables_figures.md,Supplementary intestinal comparison
+REN,Kidney cortex,REN | GTEx kidney cortex,5.9e-3,6.6e-6,0.108,0.055,0.055,2292,weak exposure signal and uninformative colocalization,02_原始数据/gaoxueyaqiguanzhou/Paper02_ACE_RAS/投稿_EJCI/08_构建源文件（不投稿）/src/_table1.md,Table 1
+REN,Adrenal gland,REN | GTEx adrenal gland,3.8e-4,6.6e-6,0.109,0.040,0.040,2860,weak exposure signal and uninformative colocalization,02_原始数据/gaoxueyaqiguanzhou/Paper02_ACE_RAS/投稿_EJCI/08_构建源文件（不投稿）/src/_table1.md,Table 1
+REN,Aorta,REN | GTEx aorta,not testable,not testable,,,,,no testable cis-eQTL,02_原始数据/gaoxueyaqiguanzhou/Paper02_ACE_RAS/投稿_EJCI/08_构建源文件（不投稿）/src/_table1.md,Table 1

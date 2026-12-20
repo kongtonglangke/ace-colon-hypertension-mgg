@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the manuscript below."
+title: "Code and derived tables for: Replication of a colonic ACE regulatory signal and its colocalization with hypertension diagnosis"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+repository-code: "https://github.com/kongtonglangke/ace-colon-hypertension-mgg"
+authors:
+  - family-names: Wang
+    given-names: Yan
+    affiliation: "Department of Nephrology, Affiliated Hospital of Gansu Medical College, Pingliang, Gansu 744000, China"
+  - family-names: Bai
+    given-names: Jing
+    affiliation: "Department of Cardiovascular Medicine, Affiliated Hospital of Gansu Medical College, Pingliang, Gansu 744000, China"
+keywords:
+  - angiotensin-converting enzyme
+  - hypertension
+  - colonic mucosa
+  - expression quantitative trait loci
+  - colocalization
+  - variant coverage
